@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#FFF59D;
+    min-height:100vh;
+    font-family:'Chewy',cursive;
+}
+
+/* About Button */
+
+nav{
+    display:flex;
+    justify-content:flex-end;
+    padding:25px;
+}
+
+.about-btn{
+    text-decoration:none;
+    color:#FBC02D;
+    background:white;
+    padding:12px 24px;
+    border-radius:30px;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.about-btn:hover{
+    transform:scale(1.08);
+}
+
+/* Main Section */
+
+.container{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:80vh;
+}
+
+/* Cocino */
+
+h1{
+    font-size:120px;
+    color:#FFD600;
+    text-shadow:4px 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Tagline */
+
+.tagline{
+    font-size:38px;
+    color:#FBC02D;
+    margin-bottom:60px;
+}
+
+/* Categories */
+
+.categories{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* Category Buttons */
+
+.categories a{
+    text-decoration:none;
+    color:#FBC02D;
+    background:white;
+    width:320px;
+    text-align:center;
+    padding:18px;
+    border-radius:50px;
+    font-size:28px;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.categories a:hover{
+    transform:translateY(-5px);
+}

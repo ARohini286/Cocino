@@ -1,0 +1,142 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#FFF59D;
+    font-family:'Chewy', cursive;
+    min-height:100vh;
+}
+
+/* Navigation */
+
+nav{
+    display:flex;
+    justify-content:flex-end;
+    padding:25px;
+}
+
+.home-btn{
+    text-decoration:none;
+    background:white;
+    color:#D89A00;
+    padding:12px 28px;
+    border-radius:40px;
+    font-size:22px;
+    box-shadow:0px 4px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.home-btn:hover{
+    transform:scale(1.08);
+}
+
+/* Page Title */
+
+.page-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.page-title h1{
+    font-size:80px;
+    color:#FFD600;
+    text-shadow:5px 5px 10px rgba(0,0,0,0.12);
+}
+
+.page-title p{
+    font-size:24px;
+    color:#A66A00;
+    margin-top:10px;
+}
+
+/* Recipe Grid */
+
+.recipe-container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+    padding-bottom:30px;
+}
+
+/* Recipe Cards */
+
+.recipe-card{
+    background:white;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.recipe-card:hover{
+    transform:translateY(-5px);
+}
+
+.recipe-card h2{
+    color:#D89A00;
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.recipe-card p{
+    color:#A66A00;
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.recipe-card ul{
+    padding-left:25px;
+}
+
+.recipe-card li{
+    color:#A66A00;
+    font-size:22px;
+    margin-bottom:12px;
+    line-height:1.5;
+}
+
+/* More Recipes Message */
+
+.coming-soon{
+    text-align:center;
+    margin:50px 0;
+    font-size:32px;
+    color:#D89A00;
+    line-height:1.6;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .page-title h1{
+        font-size:55px;
+    }
+
+    .page-title p{
+        font-size:20px;
+    }
+
+    .recipe-container{
+        width:95%;
+    }
+
+    .recipe-card h2{
+        font-size:28px;
+    }
+
+    .recipe-card p,
+    .recipe-card li{
+        font-size:18px;
+    }
+
+    .coming-soon{
+        font-size:24px;
+        padding:0 15px;
+    }
+}
